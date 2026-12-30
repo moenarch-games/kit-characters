@@ -2,7 +2,7 @@
 
 People, animals, monsters and robots, with their clothing, hair, weapons and animations, for games.
 
-The kits are built in [asset-tooling](https://github.com/moritzbrantner/asset-tooling), where their sources are. This repository holds the finished kits: their downloads, guides and pictures.
+Most kits come from [asset-tooling](https://github.com/moritzbrantner/asset-tooling), where they are still built. New shared kits are added here, with the recipes that build them.
 
 ## Moving here
 
