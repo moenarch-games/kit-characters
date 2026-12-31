@@ -17,6 +17,7 @@ A kit that only one game uses lives in that game.
 | [`humanoid-equipment`](kits/humanoid-equipment.md) | weapons, shields, bows, hats and hand tools | 3d-lab, arpg, mmorpg | [files](https://github.com/moenarch-games/kit-characters/releases/tag/humanoid-equipment) |
 | [`humanoid-ranger-female`](kits/humanoid-ranger-female.md) | a woman in ranger's clothes with every movement | mmorpg | [files](https://github.com/moenarch-games/kit-characters/releases/tag/humanoid-ranger-female) |
 | [`humanoid-ranger-male`](kits/humanoid-ranger-male.md) | a man in ranger's clothes with every movement | mmorpg | [files](https://github.com/moenarch-games/kit-characters/releases/tag/humanoid-ranger-male) |
+| [`mounts`](kits/mounts.md) | a tacked riding horse with its gaits and the places for a rider | crusader, and the Rangers' riding clips | [files](https://github.com/moenarch-games/kit-characters/releases/tag/mounts) |
 | [`redbrand-kit`](kits/redbrand-kit.md) | bandits in long oxblood coats, on the shared man | mmorpg | [files](https://github.com/moenarch-games/kit-characters/releases/tag/redbrand-kit) |
 | [`textured-hair-kit`](kits/textured-hair-kit.md) | curly, coily and braided hairstyles for the shared heads | mmorpg | [files](https://github.com/moenarch-games/kit-characters/releases/tag/textured-hair-kit) |
 | [`toy-people`](kits/toy-people.md) | forty cartoon people with a wardrobe, tools and movements | my-farm, raid-defense, zoo | [files](https://github.com/moenarch-games/kit-characters/releases/tag/toy-people) |
