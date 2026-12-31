@@ -7,7 +7,7 @@
 [asset-tooling](https://github.com/moritzbrantner/asset-tooling) is the tool: a checkout beside this repository, with `bun install` done, Blender (`mise run setup:blender` there) and KTX-Software's `ktx`.
 
 ```sh
-ASSET_TOOLING_BLENDER=<blender> bun kits/toy-people.ts
+ASSET_TOOLING_BLENDER=<blender> bun kits/humanoid-equipment.ts
 ```
 
 That builds in `target/kits/<name>`, checks what the kit may cost, and writes the files of the release to `assets/kits/<name>`. Git ignores both folders.
