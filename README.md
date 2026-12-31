@@ -9,9 +9,12 @@ A kit that only one game uses lives in that game.
 | Kit | What it is | Used by | Download |
 | --- | --- | --- | --- |
 | [`animal-animations`](kits/animal-animations.md) | cows, horses, sheep, goats, pigs, poultry, a dog, a cat and more, with their gaits and behaviour | zoo and other kits | [files](https://github.com/moenarch-games/kit-characters/releases/tag/animal-animations) |
+| [`humanoid-body-female`](kits/humanoid-body-female.md) | a woman with a face, hair and movements | mmorpg | [files](https://github.com/moenarch-games/kit-characters/releases/tag/humanoid-body-female) |
 | [`humanoid-body-male`](kits/humanoid-body-male.md) | a man with faces, hair, builds and movements | 3d-lab, arpg, mmorpg | [files](https://github.com/moenarch-games/kit-characters/releases/tag/humanoid-body-male) |
 | [`humanoid-clothing`](kits/humanoid-clothing.md) | garments, cloths and colours to combine | arpg, mmorpg | [files](https://github.com/moenarch-games/kit-characters/releases/tag/humanoid-clothing) |
 | [`humanoid-equipment`](kits/humanoid-equipment.md) | weapons, shields, bows, hats and hand tools | 3d-lab, arpg, mmorpg | [files](https://github.com/moenarch-games/kit-characters/releases/tag/humanoid-equipment) |
+| [`humanoid-ranger-female`](kits/humanoid-ranger-female.md) | a woman in ranger's clothes with every movement | mmorpg | [files](https://github.com/moenarch-games/kit-characters/releases/tag/humanoid-ranger-female) |
+| [`humanoid-ranger-male`](kits/humanoid-ranger-male.md) | a man in ranger's clothes with every movement | mmorpg | [files](https://github.com/moenarch-games/kit-characters/releases/tag/humanoid-ranger-male) |
 
 Each release holds the kit as one archive, with its checksum and what it was built from (`lineage.json`), and beside it the models one by one, for a page that loads only what it shows. `<name>` is always the newest build; `<name>-v<N>` are the builds that stay, for a game to pin. How they are built: [`kits/`](kits/README.md).
 

@@ -1,6 +1,6 @@
 # kit-characters
 
-Kits that several games share. A model that only one game uses goes into that game's repository instead.
+Kits that several games share. A model that only one game uses goes into that game's repository instead. The two Rangers are the exception: only mmorpg uses them, but they are too large for its Git history.
 
 - **A new kit** is `kits/<name>.ts` with its recipes in `kits/recipes/`, a guide `kits/<name>.md` and a test: `kits/README.md` says how one is built and published. [asset-tooling](https://github.com/moritzbrantner/asset-tooling) is the tool that runs Blender and writes the bundle; follow its [kit standard](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/kit-standard.md).
 - Each kit has one release named after it, the newest build, and `<name>-v<N>` for each build that stays. asset-tooling's `scripts/publish-kit.sh` makes both. The built bundle is not in Git.
