@@ -2,7 +2,18 @@
 
 People and animals, with their bodies, clothing, equipment and animations, that several games share.
 
-These kits come from [asset-tooling](https://github.com/moritzbrantner/asset-tooling), where they are still built, and move here with their recipes. A kit that only one game uses lives in that game.
+A kit that only one game uses lives in that game.
+
+## Kits
+
+| Kit | What it is | Used by | Download |
+| --- | --- | --- | --- |
+| [`animal-animations`](kits/animal-animations.md) | cows, horses, sheep, goats, pigs, poultry, a dog, a cat and more, with their gaits and behaviour | zoo and other kits | [files](https://github.com/moenarch-games/kit-characters/releases/tag/animal-animations) |
+| [`humanoid-body-male`](kits/humanoid-body-male.md) | a man with faces, hair, builds and movements | 3d-lab, arpg, mmorpg | [files](https://github.com/moenarch-games/kit-characters/releases/tag/humanoid-body-male) |
+| [`humanoid-clothing`](kits/humanoid-clothing.md) | garments, cloths and colours to combine | arpg, mmorpg | [files](https://github.com/moenarch-games/kit-characters/releases/tag/humanoid-clothing) |
+| [`humanoid-equipment`](kits/humanoid-equipment.md) | weapons, shields, bows, hats and hand tools | 3d-lab, arpg, mmorpg | [files](https://github.com/moenarch-games/kit-characters/releases/tag/humanoid-equipment) |
+
+Each release holds the kit as one archive, with its checksum and what it was built from (`lineage.json`), and beside it the models one by one, for a page that loads only what it shows. `<name>` is always the newest build; `<name>-v<N>` are the builds that stay, for a game to pin. How they are built: [`kits/`](kits/README.md).
 
 ## Moving here
 
@@ -10,11 +21,7 @@ These kits belong here but have not moved yet. Until then their downloads are in
 
 | Kit | Used by | Guide | Download |
 | --- | --- | --- | --- |
-| `animal-animations` | the kits with people and animals | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/animal-animations.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/animal-animations) |
 | `humanoid-animations` | the kits with people and animals | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/humanoid-animations.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/humanoid-animations) |
-| `humanoid-body-male` | 3d-lab, arpg, mmorpg |  | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/humanoid-body-male) |
-| `humanoid-clothing` | arpg, mmorpg | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/humanoid-clothing.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/humanoid-clothing) |
-| `humanoid-equipment` | 3d-lab, arpg, mmorpg | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/humanoid-equipment.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/humanoid-equipment) |
 | `toy-people` | my-farm, raid-defense, zoo | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/toy-people.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/toy-people) |
 
 ## Licence
