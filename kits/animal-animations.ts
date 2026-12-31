@@ -101,7 +101,7 @@ export function createZooGaitsSpec(animal: (typeof ZOO_GAITED)[number]["animal"]
 
 /** Where the clips come from: every one is the kit's own. */
 const SOURCES: AnimalCatalogue["sources"] = {
-  "animal-animations": { title: "Original: gait tables and behaviours of the animal animation kit", licence: "original", url: "https://github.com/moritzbrantner/asset-tooling/blob/main/kits/animal-animations.md" },
+  "animal-animations": { title: "Original: gait tables and behaviours of the animal animation kit", licence: "original", url: "https://github.com/moenarch-games/kit-characters/blob/main/kits/animal-animations.md" },
 };
 
 /** Blender writes a zero tangent where the tangents round a vertex cancel out (a fold in the wool): give it one across its normal. */
